@@ -1,0 +1,874 @@
+n,id,nome
+1,3_4_Sit-Up,3/4 Sit-Up
+2,90_90_Hamstring,90/90 Hamstring
+3,Ab_Crunch_Machine,Ab Crunch Machine
+4,Ab_Roller,Ab Roller
+5,Adductor,Adductor
+6,Adductor_Groin,Adductor/Groin
+7,Advanced_Kettlebell_Windmill,Advanced Kettlebell Windmill
+8,Air_Bike,Air Bike
+9,All_Fours_Quad_Stretch,All Fours Quad Stretch
+10,Alternate_Hammer_Curl,Alternate Hammer Curl
+11,Alternate_Heel_Touchers,Alternate Heel Touchers
+12,Alternate_Incline_Dumbbell_Curl,Alternate Incline Dumbbell Curl
+13,Alternate_Leg_Diagonal_Bound,Alternate Leg Diagonal Bound
+14,Alternating_Cable_Shoulder_Press,Alternating Cable Shoulder Press
+15,Alternating_Deltoid_Raise,Alternating Deltoid Raise
+16,Alternating_Floor_Press,Alternating Floor Press
+17,Alternating_Hang_Clean,Alternating Hang Clean
+18,Alternating_Kettlebell_Press,Alternating Kettlebell Press
+19,Alternating_Kettlebell_Row,Alternating Kettlebell Row
+20,Alternating_Renegade_Row,Alternating Renegade Row
+21,Ankle_Circles,Ankle Circles
+22,Ankle_On_The_Knee,Ankle On The Knee
+23,Anterior_Tibialis-SMR,Anterior Tibialis-SMR
+24,Anti-Gravity_Press,Anti-Gravity Press
+25,Arm_Circles,Arm Circles
+26,Arnold_Dumbbell_Press,Arnold Dumbbell Press
+27,Around_The_Worlds,Around The Worlds
+28,Atlas_Stone_Trainer,Atlas Stone Trainer
+29,Atlas_Stones,Atlas Stones
+30,Axle_Deadlift,Axle Deadlift
+31,Back_Flyes_-_With_Bands,Back Flyes - With Bands
+32,Backward_Drag,Backward Drag
+33,Backward_Medicine_Ball_Throw,Backward Medicine Ball Throw
+34,Balance_Board,Balance Board
+35,Ball_Leg_Curl,Ball Leg Curl
+36,Band_Assisted_Pull-Up,Band Assisted Pull-Up
+37,Band_Good_Morning,Band Good Morning
+38,Band_Good_Morning_Pull_Through,Band Good Morning (Pull Through)
+39,Band_Hip_Adductions,Band Hip Adductions
+40,Band_Pull_Apart,Band Pull Apart
+41,Band_Skull_Crusher,Band Skull Crusher
+42,Barbell_Ab_Rollout,Barbell Ab Rollout
+43,Barbell_Ab_Rollout_-_On_Knees,Barbell Ab Rollout - On Knees
+44,Barbell_Bench_Press_-_Medium_Grip,Barbell Bench Press - Medium Grip
+45,Barbell_Curl,Barbell Curl
+46,Barbell_Curls_Lying_Against_An_Incline,Barbell Curls Lying Against An Incline
+47,Barbell_Deadlift,Barbell Deadlift
+48,Barbell_Full_Squat,Barbell Full Squat
+49,Barbell_Glute_Bridge,Barbell Glute Bridge
+50,Barbell_Guillotine_Bench_Press,Barbell Guillotine Bench Press
+51,Barbell_Hack_Squat,Barbell Hack Squat
+52,Barbell_Hip_Thrust,Barbell Hip Thrust
+53,Barbell_Incline_Bench_Press_-_Medium_Grip,Barbell Incline Bench Press - Medium Grip
+54,Barbell_Incline_Shoulder_Raise,Barbell Incline Shoulder Raise
+55,Barbell_Lunge,Barbell Lunge
+56,Barbell_Rear_Delt_Row,Barbell Rear Delt Row
+57,Barbell_Rollout_from_Bench,Barbell Rollout from Bench
+58,Barbell_Seated_Calf_Raise,Barbell Seated Calf Raise
+59,Barbell_Shoulder_Press,Barbell Shoulder Press
+60,Barbell_Shrug,Barbell Shrug
+61,Barbell_Shrug_Behind_The_Back,Barbell Shrug Behind The Back
+62,Barbell_Side_Bend,Barbell Side Bend
+63,Barbell_Side_Split_Squat,Barbell Side Split Squat
+64,Barbell_Squat,Barbell Squat
+65,Barbell_Squat_To_A_Bench,Barbell Squat To A Bench
+66,Barbell_Step_Ups,Barbell Step Ups
+67,Barbell_Walking_Lunge,Barbell Walking Lunge
+68,Battling_Ropes,Battling Ropes
+69,Bear_Crawl_Sled_Drags,Bear Crawl Sled Drags
+70,Behind_Head_Chest_Stretch,Behind Head Chest Stretch
+71,Bench_Dips,Bench Dips
+72,Bench_Jump,Bench Jump
+73,Bench_Press_-_Powerlifting,Bench Press - Powerlifting
+74,Bench_Press_-_With_Bands,Bench Press - With Bands
+75,Bench_Press_with_Chains,Bench Press with Chains
+76,Bench_Sprint,Bench Sprint
+77,Bent_Over_Barbell_Row,Bent Over Barbell Row
+78,Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench,Bent Over Dumbbell Rear Delt Raise With Head On Bench
+79,Bent_Over_Low-Pulley_Side_Lateral,Bent Over Low-Pulley Side Lateral
+80,Bent_Over_One-Arm_Long_Bar_Row,Bent Over One-Arm Long Bar Row
+81,Bent_Over_Two-Arm_Long_Bar_Row,Bent Over Two-Arm Long Bar Row
+82,Bent_Over_Two-Dumbbell_Row,Bent Over Two-Dumbbell Row
+83,Bent_Over_Two-Dumbbell_Row_With_Palms_In,Bent Over Two-Dumbbell Row With Palms In
+84,Bent_Press,Bent Press
+85,Bent-Arm_Barbell_Pullover,Bent-Arm Barbell Pullover
+86,Bent-Arm_Dumbbell_Pullover,Bent-Arm Dumbbell Pullover
+87,Bent-Knee_Hip_Raise,Bent-Knee Hip Raise
+88,Bicycling,Bicycling
+89,Bicycling_Stationary,"Bicycling, Stationary"
+90,Board_Press,Board Press
+91,Body_Tricep_Press,Body Tricep Press
+92,Body-Up,Body-Up
+93,Bodyweight_Flyes,Bodyweight Flyes
+94,Bodyweight_Mid_Row,Bodyweight Mid Row
+95,Bodyweight_Squat,Bodyweight Squat
+96,Bodyweight_Walking_Lunge,Bodyweight Walking Lunge
+97,Bosu_Ball_Cable_Crunch_With_Side_Bends,Bosu Ball Cable Crunch With Side Bends
+98,Bottoms_Up,Bottoms Up
+99,Bottoms-Up_Clean_From_The_Hang_Position,Bottoms-Up Clean From The Hang Position
+100,Box_Jump_Multiple_Response,Box Jump (Multiple Response)
+101,Box_Skip,Box Skip
+102,Box_Squat,Box Squat
+103,Box_Squat_with_Bands,Box Squat with Bands
+104,Box_Squat_with_Chains,Box Squat with Chains
+105,Brachialis-SMR,Brachialis-SMR
+106,Bradford_Rocky_Presses,Bradford/Rocky Presses
+107,Butt_Lift_Bridge,Butt Lift (Bridge)
+108,Butt-Ups,Butt-Ups
+109,Butterfly,Butterfly
+110,Cable_Chest_Press,Cable Chest Press
+111,Cable_Crossover,Cable Crossover
+112,Cable_Crunch,Cable Crunch
+113,Cable_Deadlifts,Cable Deadlifts
+114,Cable_Hammer_Curls_-_Rope_Attachment,Cable Hammer Curls - Rope Attachment
+115,Cable_Hip_Adduction,Cable Hip Adduction
+116,Cable_Incline_Pushdown,Cable Incline Pushdown
+117,Cable_Incline_Triceps_Extension,Cable Incline Triceps Extension
+118,Cable_Internal_Rotation,Cable Internal Rotation
+119,Cable_Iron_Cross,Cable Iron Cross
+120,Cable_Judo_Flip,Cable Judo Flip
+121,Cable_Lying_Triceps_Extension,Cable Lying Triceps Extension
+122,Cable_One_Arm_Tricep_Extension,Cable One Arm Tricep Extension
+123,Cable_Preacher_Curl,Cable Preacher Curl
+124,Cable_Rear_Delt_Fly,Cable Rear Delt Fly
+125,Cable_Reverse_Crunch,Cable Reverse Crunch
+126,Cable_Rope_Overhead_Triceps_Extension,Cable Rope Overhead Triceps Extension
+127,Cable_Rope_Rear-Delt_Rows,Cable Rope Rear-Delt Rows
+128,Cable_Russian_Twists,Cable Russian Twists
+129,Cable_Seated_Crunch,Cable Seated Crunch
+130,Cable_Seated_Lateral_Raise,Cable Seated Lateral Raise
+131,Cable_Shoulder_Press,Cable Shoulder Press
+132,Cable_Shrugs,Cable Shrugs
+133,Cable_Wrist_Curl,Cable Wrist Curl
+134,Calf_Press,Calf Press
+135,Calf_Press_On_The_Leg_Press_Machine,Calf Press On The Leg Press Machine
+136,Calf_Raise_On_A_Dumbbell,Calf Raise On A Dumbbell
+137,Calf_Raises_-_With_Bands,Calf Raises - With Bands
+138,Calf_Stretch_Elbows_Against_Wall,Calf Stretch Elbows Against Wall
+139,Calf_Stretch_Hands_Against_Wall,Calf Stretch Hands Against Wall
+140,Calf-Machine_Shoulder_Shrug,Calf-Machine Shoulder Shrug
+141,Calves-SMR,Calves-SMR
+142,Car_Deadlift,Car Deadlift
+143,Car_Drivers,Car Drivers
+144,Carioca_Quick_Step,Carioca Quick Step
+145,Cat_Stretch,Cat Stretch
+146,Catch_and_Overhead_Throw,Catch and Overhead Throw
+147,Chain_Handle_Extension,Chain Handle Extension
+148,Chain_Press,Chain Press
+149,Chair_Leg_Extended_Stretch,Chair Leg Extended Stretch
+150,Chair_Lower_Back_Stretch,Chair Lower Back Stretch
+151,Chair_Squat,Chair Squat
+152,Chair_Upper_Body_Stretch,Chair Upper Body Stretch
+153,Chest_And_Front_Of_Shoulder_Stretch,Chest And Front Of Shoulder Stretch
+154,Chest_Push_multiple_response,Chest Push (multiple response)
+155,Chest_Push_single_response,Chest Push (single response)
+156,Chest_Push_from_3_point_stance,Chest Push from 3 point stance
+157,Chest_Push_with_Run_Release,Chest Push with Run Release
+158,Chest_Stretch_on_Stability_Ball,Chest Stretch on Stability Ball
+159,Childs_Pose,Child's Pose
+160,Chin_To_Chest_Stretch,Chin To Chest Stretch
+161,Chin-Up,Chin-Up
+162,Circus_Bell,Circus Bell
+163,Clean,Clean
+164,Clean_and_Jerk,Clean and Jerk
+165,Clean_and_Press,Clean and Press
+166,Clean_Deadlift,Clean Deadlift
+167,Clean_from_Blocks,Clean from Blocks
+168,Clean_Pull,Clean Pull
+169,Clean_Shrug,Clean Shrug
+170,Clock_Push-Up,Clock Push-Up
+171,Close-Grip_Barbell_Bench_Press,Close-Grip Barbell Bench Press
+172,Close-Grip_Dumbbell_Press,Close-Grip Dumbbell Press
+173,Close-Grip_EZ_Bar_Curl,Close-Grip EZ Bar Curl
+174,Close-Grip_EZ-Bar_Curl_with_Band,Close-Grip EZ-Bar Curl with Band
+175,Close-Grip_EZ-Bar_Press,Close-Grip EZ-Bar Press
+176,Close-Grip_Front_Lat_Pulldown,Close-Grip Front Lat Pulldown
+177,Close-Grip_Push-Up_off_of_a_Dumbbell,Close-Grip Push-Up off of a Dumbbell
+178,Close-Grip_Standing_Barbell_Curl,Close-Grip Standing Barbell Curl
+179,Cocoons,Cocoons
+180,Conans_Wheel,Conan's Wheel
+181,Concentration_Curls,Concentration Curls
+182,Cross_Body_Hammer_Curl,Cross Body Hammer Curl
+183,Cross_Over_-_With_Bands,Cross Over - With Bands
+184,Cross-Body_Crunch,Cross-Body Crunch
+185,Crossover_Reverse_Lunge,Crossover Reverse Lunge
+186,Crucifix,Crucifix
+187,Crunch_-_Hands_Overhead,Crunch - Hands Overhead
+188,Crunch_-_Legs_On_Exercise_Ball,Crunch - Legs On Exercise Ball
+189,Crunches,Crunches
+190,Cuban_Press,Cuban Press
+191,Dancers_Stretch,Dancer's Stretch
+192,Dead_Bug,Dead Bug
+193,Deadlift_with_Bands,Deadlift with Bands
+194,Deadlift_with_Chains,Deadlift with Chains
+195,Decline_Barbell_Bench_Press,Decline Barbell Bench Press
+196,Decline_Close-Grip_Bench_To_Skull_Crusher,Decline Close-Grip Bench To Skull Crusher
+197,Decline_Crunch,Decline Crunch
+198,Decline_Dumbbell_Bench_Press,Decline Dumbbell Bench Press
+199,Decline_Dumbbell_Flyes,Decline Dumbbell Flyes
+200,Decline_Dumbbell_Triceps_Extension,Decline Dumbbell Triceps Extension
+201,Decline_EZ_Bar_Triceps_Extension,Decline EZ Bar Triceps Extension
+202,Decline_Oblique_Crunch,Decline Oblique Crunch
+203,Decline_Push-Up,Decline Push-Up
+204,Decline_Reverse_Crunch,Decline Reverse Crunch
+205,Decline_Smith_Press,Decline Smith Press
+206,Deficit_Deadlift,Deficit Deadlift
+207,Depth_Jump_Leap,Depth Jump Leap
+208,Dip_Machine,Dip Machine
+209,Dips_-_Chest_Version,Dips - Chest Version
+210,Dips_-_Triceps_Version,Dips - Triceps Version
+211,Donkey_Calf_Raises,Donkey Calf Raises
+212,Double_Kettlebell_Alternating_Hang_Clean,Double Kettlebell Alternating Hang Clean
+213,Double_Kettlebell_Jerk,Double Kettlebell Jerk
+214,Double_Kettlebell_Push_Press,Double Kettlebell Push Press
+215,Double_Kettlebell_Snatch,Double Kettlebell Snatch
+216,Double_Kettlebell_Windmill,Double Kettlebell Windmill
+217,Double_Leg_Butt_Kick,Double Leg Butt Kick
+218,Downward_Facing_Balance,Downward Facing Balance
+219,Drag_Curl,Drag Curl
+220,Drop_Push,Drop Push
+221,Dumbbell_Alternate_Bicep_Curl,Dumbbell Alternate Bicep Curl
+222,Dumbbell_Bench_Press,Dumbbell Bench Press
+223,Dumbbell_Bench_Press_with_Neutral_Grip,Dumbbell Bench Press with Neutral Grip
+224,Dumbbell_Bicep_Curl,Dumbbell Bicep Curl
+225,Dumbbell_Clean,Dumbbell Clean
+226,Dumbbell_Floor_Press,Dumbbell Floor Press
+227,Dumbbell_Flyes,Dumbbell Flyes
+228,Dumbbell_Incline_Row,Dumbbell Incline Row
+229,Dumbbell_Incline_Shoulder_Raise,Dumbbell Incline Shoulder Raise
+230,Dumbbell_Lunges,Dumbbell Lunges
+231,Dumbbell_Lying_One-Arm_Rear_Lateral_Raise,Dumbbell Lying One-Arm Rear Lateral Raise
+232,Dumbbell_Lying_Pronation,Dumbbell Lying Pronation
+233,Dumbbell_Lying_Rear_Lateral_Raise,Dumbbell Lying Rear Lateral Raise
+234,Dumbbell_Lying_Supination,Dumbbell Lying Supination
+235,Dumbbell_One-Arm_Shoulder_Press,Dumbbell One-Arm Shoulder Press
+236,Dumbbell_One-Arm_Triceps_Extension,Dumbbell One-Arm Triceps Extension
+237,Dumbbell_One-Arm_Upright_Row,Dumbbell One-Arm Upright Row
+238,Dumbbell_Prone_Incline_Curl,Dumbbell Prone Incline Curl
+239,Dumbbell_Raise,Dumbbell Raise
+240,Dumbbell_Rear_Lunge,Dumbbell Rear Lunge
+241,Dumbbell_Scaption,Dumbbell Scaption
+242,Dumbbell_Seated_Box_Jump,Dumbbell Seated Box Jump
+243,Dumbbell_Seated_One-Leg_Calf_Raise,Dumbbell Seated One-Leg Calf Raise
+244,Dumbbell_Shoulder_Press,Dumbbell Shoulder Press
+245,Dumbbell_Shrug,Dumbbell Shrug
+246,Dumbbell_Side_Bend,Dumbbell Side Bend
+247,Dumbbell_Squat,Dumbbell Squat
+248,Dumbbell_Squat_To_A_Bench,Dumbbell Squat To A Bench
+249,Dumbbell_Step_Ups,Dumbbell Step Ups
+250,Dumbbell_Tricep_Extension_-Pronated_Grip,Dumbbell Tricep Extension -Pronated Grip
+251,Dynamic_Back_Stretch,Dynamic Back Stretch
+252,Dynamic_Chest_Stretch,Dynamic Chest Stretch
+253,Elbow_Circles,Elbow Circles
+254,Elbow_to_Knee,Elbow to Knee
+255,Elbows_Back,Elbows Back
+256,Elevated_Back_Lunge,Elevated Back Lunge
+257,Elevated_Cable_Rows,Elevated Cable Rows
+258,Elliptical_Trainer,Elliptical Trainer
+259,Exercise_Ball_Crunch,Exercise Ball Crunch
+260,Exercise_Ball_Pull-In,Exercise Ball Pull-In
+261,Extended_Range_One-Arm_Kettlebell_Floor_Press,Extended Range One-Arm Kettlebell Floor Press
+262,External_Rotation,External Rotation
+263,External_Rotation_with_Band,External Rotation with Band
+264,External_Rotation_with_Cable,External Rotation with Cable
+265,EZ-Bar_Curl,EZ-Bar Curl
+266,EZ-Bar_Skullcrusher,EZ-Bar Skullcrusher
+267,Face_Pull,Face Pull
+268,Farmers_Walk,Farmer's Walk
+269,Fast_Skipping,Fast Skipping
+270,Finger_Curls,Finger Curls
+271,Flat_Bench_Cable_Flyes,Flat Bench Cable Flyes
+272,Flat_Bench_Leg_Pull-In,Flat Bench Leg Pull-In
+273,Flat_Bench_Lying_Leg_Raise,Flat Bench Lying Leg Raise
+274,Flexor_Incline_Dumbbell_Curls,Flexor Incline Dumbbell Curls
+275,Floor_Glute-Ham_Raise,Floor Glute-Ham Raise
+276,Floor_Press,Floor Press
+277,Floor_Press_with_Chains,Floor Press with Chains
+278,Flutter_Kicks,Flutter Kicks
+279,Foot-SMR,Foot-SMR
+280,Forward_Drag_with_Press,Forward Drag with Press
+281,Frankenstein_Squat,Frankenstein Squat
+282,Freehand_Jump_Squat,Freehand Jump Squat
+283,Frog_Hops,Frog Hops
+284,Frog_Sit-Ups,Frog Sit-Ups
+285,Front_Barbell_Squat,Front Barbell Squat
+286,Front_Barbell_Squat_To_A_Bench,Front Barbell Squat To A Bench
+287,Front_Box_Jump,Front Box Jump
+288,Front_Cable_Raise,Front Cable Raise
+289,Front_Cone_Hops_or_hurdle_hops,Front Cone Hops (or hurdle hops)
+290,Front_Dumbbell_Raise,Front Dumbbell Raise
+291,Front_Incline_Dumbbell_Raise,Front Incline Dumbbell Raise
+292,Front_Leg_Raises,Front Leg Raises
+293,Front_Plate_Raise,Front Plate Raise
+294,Front_Raise_And_Pullover,Front Raise And Pullover
+295,Front_Squat_Clean_Grip,Front Squat (Clean Grip)
+296,Front_Squats_With_Two_Kettlebells,Front Squats With Two Kettlebells
+297,Front_Two-Dumbbell_Raise,Front Two-Dumbbell Raise
+298,Full_Range-Of-Motion_Lat_Pulldown,Full Range-Of-Motion Lat Pulldown
+299,Gironda_Sternum_Chins,Gironda Sternum Chins
+300,Glute_Ham_Raise,Glute Ham Raise
+301,Glute_Kickback,Glute Kickback
+302,Goblet_Squat,Goblet Squat
+303,Good_Morning,Good Morning
+304,Good_Morning_off_Pins,Good Morning off Pins
+305,Gorilla_Chin_Crunch,Gorilla Chin/Crunch
+306,Groin_and_Back_Stretch,Groin and Back Stretch
+307,Groiners,Groiners
+308,Hack_Squat,Hack Squat
+309,Hammer_Curls,Hammer Curls
+310,Hammer_Grip_Incline_DB_Bench_Press,Hammer Grip Incline DB Bench Press
+311,Hamstring_Stretch,Hamstring Stretch
+312,Hamstring-SMR,Hamstring-SMR
+313,Handstand_Push-Ups,Handstand Push-Ups
+314,Hang_Clean,Hang Clean
+315,Hang_Clean_-_Below_the_Knees,Hang Clean - Below the Knees
+316,Hang_Snatch,Hang Snatch
+317,Hang_Snatch_-_Below_Knees,Hang Snatch - Below Knees
+318,Hanging_Bar_Good_Morning,Hanging Bar Good Morning
+319,Hanging_Leg_Raise,Hanging Leg Raise
+320,Hanging_Pike,Hanging Pike
+321,Heaving_Snatch_Balance,Heaving Snatch Balance
+322,Heavy_Bag_Thrust,Heavy Bag Thrust
+323,High_Cable_Curls,High Cable Curls
+324,Hip_Circles_prone,Hip Circles (prone)
+325,Hip_Extension_with_Bands,Hip Extension with Bands
+326,Hip_Flexion_with_Band,Hip Flexion with Band
+327,Hip_Lift_with_Band,Hip Lift with Band
+328,Hug_A_Ball,Hug A Ball
+329,Hug_Knees_To_Chest,Hug Knees To Chest
+330,Hurdle_Hops,Hurdle Hops
+331,Hyperextensions_Back_Extensions,Hyperextensions (Back Extensions)
+332,Hyperextensions_With_No_Hyperextension_Bench,Hyperextensions With No Hyperextension Bench
+333,Iliotibial_Tract-SMR,Iliotibial Tract-SMR
+334,Inchworm,Inchworm
+335,Incline_Barbell_Triceps_Extension,Incline Barbell Triceps Extension
+336,Incline_Bench_Pull,Incline Bench Pull
+337,Incline_Cable_Chest_Press,Incline Cable Chest Press
+338,Incline_Cable_Flye,Incline Cable Flye
+339,Incline_Dumbbell_Bench_With_Palms_Facing_In,Incline Dumbbell Bench With Palms Facing In
+340,Incline_Dumbbell_Curl,Incline Dumbbell Curl
+341,Incline_Dumbbell_Flyes,Incline Dumbbell Flyes
+342,Incline_Dumbbell_Flyes_-_With_A_Twist,Incline Dumbbell Flyes - With A Twist
+343,Incline_Dumbbell_Press,Incline Dumbbell Press
+344,Incline_Hammer_Curls,Incline Hammer Curls
+345,Incline_Inner_Biceps_Curl,Incline Inner Biceps Curl
+346,Incline_Push-Up,Incline Push-Up
+347,Incline_Push-Up_Close-Grip,Incline Push-Up Close-Grip
+348,Incline_Push-Up_Depth_Jump,Incline Push-Up Depth Jump
+349,Incline_Push-Up_Medium,Incline Push-Up Medium
+350,Incline_Push-Up_Reverse_Grip,Incline Push-Up Reverse Grip
+351,Incline_Push-Up_Wide,Incline Push-Up Wide
+352,Intermediate_Groin_Stretch,Intermediate Groin Stretch
+353,Intermediate_Hip_Flexor_and_Quad_Stretch,Intermediate Hip Flexor and Quad Stretch
+354,Internal_Rotation_with_Band,Internal Rotation with Band
+355,Inverted_Row,Inverted Row
+356,Inverted_Row_with_Straps,Inverted Row with Straps
+357,Iron_Cross,Iron Cross
+358,Iron_Crosses_stretch,Iron Crosses (stretch)
+359,Isometric_Chest_Squeezes,Isometric Chest Squeezes
+360,Isometric_Neck_Exercise_-_Front_And_Back,Isometric Neck Exercise - Front And Back
+361,Isometric_Neck_Exercise_-_Sides,Isometric Neck Exercise - Sides
+362,Isometric_Wipers,Isometric Wipers
+363,IT_Band_and_Glute_Stretch,IT Band and Glute Stretch
+364,Jackknife_Sit-Up,Jackknife Sit-Up
+365,Janda_Sit-Up,Janda Sit-Up
+366,Jefferson_Squats,Jefferson Squats
+367,Jerk_Balance,Jerk Balance
+368,Jerk_Dip_Squat,Jerk Dip Squat
+369,JM_Press,JM Press
+370,Jogging_Treadmill,"Jogging, Treadmill"
+371,Keg_Load,Keg Load
+372,Kettlebell_Arnold_Press,Kettlebell Arnold Press
+373,Kettlebell_Dead_Clean,Kettlebell Dead Clean
+374,Kettlebell_Figure_8,Kettlebell Figure 8
+375,Kettlebell_Hang_Clean,Kettlebell Hang Clean
+376,Kettlebell_One-Legged_Deadlift,Kettlebell One-Legged Deadlift
+377,Kettlebell_Pass_Between_The_Legs,Kettlebell Pass Between The Legs
+378,Kettlebell_Pirate_Ships,Kettlebell Pirate Ships
+379,Kettlebell_Pistol_Squat,Kettlebell Pistol Squat
+380,Kettlebell_Seated_Press,Kettlebell Seated Press
+381,Kettlebell_Seesaw_Press,Kettlebell Seesaw Press
+382,Kettlebell_Sumo_High_Pull,Kettlebell Sumo High Pull
+383,Kettlebell_Thruster,Kettlebell Thruster
+384,Kettlebell_Turkish_Get-Up_Lunge_style,Kettlebell Turkish Get-Up (Lunge style)
+385,Kettlebell_Turkish_Get-Up_Squat_style,Kettlebell Turkish Get-Up (Squat style)
+386,Kettlebell_Windmill,Kettlebell Windmill
+387,Kipping_Muscle_Up,Kipping Muscle Up
+388,Knee_Across_The_Body,Knee Across The Body
+389,Knee_Circles,Knee Circles
+390,Knee_Tuck_Jump,Knee Tuck Jump
+391,Knee_Hip_Raise_On_Parallel_Bars,Knee/Hip Raise On Parallel Bars
+392,Kneeling_Arm_Drill,Kneeling Arm Drill
+393,Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists,Kneeling Cable Crunch With Alternating Oblique Twists
+394,Kneeling_Cable_Triceps_Extension,Kneeling Cable Triceps Extension
+395,Kneeling_Forearm_Stretch,Kneeling Forearm Stretch
+396,Kneeling_High_Pulley_Row,Kneeling High Pulley Row
+397,Kneeling_Hip_Flexor,Kneeling Hip Flexor
+398,Kneeling_Jump_Squat,Kneeling Jump Squat
+399,Kneeling_Single-Arm_High_Pulley_Row,Kneeling Single-Arm High Pulley Row
+400,Kneeling_Squat,Kneeling Squat
+401,Landmine_180s,Landmine 180's
+402,Landmine_Linear_Jammer,Landmine Linear Jammer
+403,Lateral_Bound,Lateral Bound
+404,Lateral_Box_Jump,Lateral Box Jump
+405,Lateral_Cone_Hops,Lateral Cone Hops
+406,Lateral_Raise_-_With_Bands,Lateral Raise - With Bands
+407,Latissimus_Dorsi-SMR,Latissimus Dorsi-SMR
+408,Leg_Extensions,Leg Extensions
+409,Leg_Lift,Leg Lift
+410,Leg_Press,Leg Press
+411,Leg_Pull-In,Leg Pull-In
+412,Leg-Over_Floor_Press,Leg-Over Floor Press
+413,Leg-Up_Hamstring_Stretch,Leg-Up Hamstring Stretch
+414,Leverage_Chest_Press,Leverage Chest Press
+415,Leverage_Deadlift,Leverage Deadlift
+416,Leverage_Decline_Chest_Press,Leverage Decline Chest Press
+417,Leverage_High_Row,Leverage High Row
+418,Leverage_Incline_Chest_Press,Leverage Incline Chest Press
+419,Leverage_Iso_Row,Leverage Iso Row
+420,Leverage_Shoulder_Press,Leverage Shoulder Press
+421,Leverage_Shrug,Leverage Shrug
+422,Linear_3-Part_Start_Technique,Linear 3-Part Start Technique
+423,Linear_Acceleration_Wall_Drill,Linear Acceleration Wall Drill
+424,Linear_Depth_Jump,Linear Depth Jump
+425,Log_Lift,Log Lift
+426,London_Bridges,London Bridges
+427,Looking_At_Ceiling,Looking At Ceiling
+428,Low_Cable_Crossover,Low Cable Crossover
+429,Low_Cable_Triceps_Extension,Low Cable Triceps Extension
+430,Low_Pulley_Row_To_Neck,Low Pulley Row To Neck
+431,Lower_Back_Curl,Lower Back Curl
+432,Lower_Back-SMR,Lower Back-SMR
+433,Lunge_Pass_Through,Lunge Pass Through
+434,Lunge_Sprint,Lunge Sprint
+435,Lying_Bent_Leg_Groin,Lying Bent Leg Groin
+436,Lying_Cable_Curl,Lying Cable Curl
+437,Lying_Cambered_Barbell_Row,Lying Cambered Barbell Row
+438,Lying_Close-Grip_Bar_Curl_On_High_Pulley,Lying Close-Grip Bar Curl On High Pulley
+439,Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head,Lying Close-Grip Barbell Triceps Extension Behind The Head
+440,Lying_Close-Grip_Barbell_Triceps_Press_To_Chin,Lying Close-Grip Barbell Triceps Press To Chin
+441,Lying_Crossover,Lying Crossover
+442,Lying_Dumbbell_Tricep_Extension,Lying Dumbbell Tricep Extension
+443,Lying_Face_Down_Plate_Neck_Resistance,Lying Face Down Plate Neck Resistance
+444,Lying_Face_Up_Plate_Neck_Resistance,Lying Face Up Plate Neck Resistance
+445,Lying_Glute,Lying Glute
+446,Lying_Hamstring,Lying Hamstring
+447,Lying_High_Bench_Barbell_Curl,Lying High Bench Barbell Curl
+448,Lying_Leg_Curls,Lying Leg Curls
+449,Lying_Machine_Squat,Lying Machine Squat
+450,Lying_One-Arm_Lateral_Raise,Lying One-Arm Lateral Raise
+451,Lying_Prone_Quadriceps,Lying Prone Quadriceps
+452,Lying_Rear_Delt_Raise,Lying Rear Delt Raise
+453,Lying_Supine_Dumbbell_Curl,Lying Supine Dumbbell Curl
+454,Lying_T-Bar_Row,Lying T-Bar Row
+455,Lying_Triceps_Press,Lying Triceps Press
+456,Machine_Bench_Press,Machine Bench Press
+457,Machine_Bicep_Curl,Machine Bicep Curl
+458,Machine_Preacher_Curls,Machine Preacher Curls
+459,Machine_Shoulder_Military_Press,Machine Shoulder (Military) Press
+460,Machine_Triceps_Extension,Machine Triceps Extension
+461,Medicine_Ball_Chest_Pass,Medicine Ball Chest Pass
+462,Medicine_Ball_Full_Twist,Medicine Ball Full Twist
+463,Medicine_Ball_Scoop_Throw,Medicine Ball Scoop Throw
+464,Middle_Back_Shrug,Middle Back Shrug
+465,Middle_Back_Stretch,Middle Back Stretch
+466,Mixed_Grip_Chin,Mixed Grip Chin
+467,Monster_Walk,Monster Walk
+468,Mountain_Climbers,Mountain Climbers
+469,Moving_Claw_Series,Moving Claw Series
+470,Muscle_Snatch,Muscle Snatch
+471,Muscle_Up,Muscle Up
+472,Narrow_Stance_Hack_Squats,Narrow Stance Hack Squats
+473,Narrow_Stance_Leg_Press,Narrow Stance Leg Press
+474,Narrow_Stance_Squats,Narrow Stance Squats
+475,Natural_Glute_Ham_Raise,Natural Glute Ham Raise
+476,Neck_Press,Neck Press
+477,Neck-SMR,Neck-SMR
+478,Oblique_Crunches,Oblique Crunches
+479,Oblique_Crunches_-_On_The_Floor,Oblique Crunches - On The Floor
+480,Olympic_Squat,Olympic Squat
+481,On_Your_Side_Quad_Stretch,On Your Side Quad Stretch
+482,On-Your-Back_Quad_Stretch,On-Your-Back Quad Stretch
+483,One_Arm_Against_Wall,One Arm Against Wall
+484,One_Arm_Chin-Up,One Arm Chin-Up
+485,One_Arm_Dumbbell_Bench_Press,One Arm Dumbbell Bench Press
+486,One_Arm_Dumbbell_Preacher_Curl,One Arm Dumbbell Preacher Curl
+487,One_Arm_Floor_Press,One Arm Floor Press
+488,One_Arm_Lat_Pulldown,One Arm Lat Pulldown
+489,One_Arm_Pronated_Dumbbell_Triceps_Extension,One Arm Pronated Dumbbell Triceps Extension
+490,One_Arm_Supinated_Dumbbell_Triceps_Extension,One Arm Supinated Dumbbell Triceps Extension
+491,One_Half_Locust,One Half Locust
+492,One_Handed_Hang,One Handed Hang
+493,One_Knee_To_Chest,One Knee To Chest
+494,One_Leg_Barbell_Squat,One Leg Barbell Squat
+495,One-Arm_Dumbbell_Row,One-Arm Dumbbell Row
+496,One-Arm_Flat_Bench_Dumbbell_Flye,One-Arm Flat Bench Dumbbell Flye
+497,One-Arm_High-Pulley_Cable_Side_Bends,One-Arm High-Pulley Cable Side Bends
+498,One-Arm_Incline_Lateral_Raise,One-Arm Incline Lateral Raise
+499,One-Arm_Kettlebell_Clean,One-Arm Kettlebell Clean
+500,One-Arm_Kettlebell_Clean_and_Jerk,One-Arm Kettlebell Clean and Jerk
+501,One-Arm_Kettlebell_Floor_Press,One-Arm Kettlebell Floor Press
+502,One-Arm_Kettlebell_Jerk,One-Arm Kettlebell Jerk
+503,One-Arm_Kettlebell_Military_Press_To_The_Side,One-Arm Kettlebell Military Press To The Side
+504,One-Arm_Kettlebell_Para_Press,One-Arm Kettlebell Para Press
+505,One-Arm_Kettlebell_Push_Press,One-Arm Kettlebell Push Press
+506,One-Arm_Kettlebell_Row,One-Arm Kettlebell Row
+507,One-Arm_Kettlebell_Snatch,One-Arm Kettlebell Snatch
+508,One-Arm_Kettlebell_Split_Jerk,One-Arm Kettlebell Split Jerk
+509,One-Arm_Kettlebell_Split_Snatch,One-Arm Kettlebell Split Snatch
+510,One-Arm_Kettlebell_Swings,One-Arm Kettlebell Swings
+511,One-Arm_Long_Bar_Row,One-Arm Long Bar Row
+512,One-Arm_Medicine_Ball_Slam,One-Arm Medicine Ball Slam
+513,One-Arm_Open_Palm_Kettlebell_Clean,One-Arm Open Palm Kettlebell Clean
+514,One-Arm_Overhead_Kettlebell_Squats,One-Arm Overhead Kettlebell Squats
+515,One-Arm_Side_Deadlift,One-Arm Side Deadlift
+516,One-Arm_Side_Laterals,One-Arm Side Laterals
+517,One-Legged_Cable_Kickback,One-Legged Cable Kickback
+518,Open_Palm_Kettlebell_Clean,Open Palm Kettlebell Clean
+519,Otis-Up,Otis-Up
+520,Overhead_Cable_Curl,Overhead Cable Curl
+521,Overhead_Lat,Overhead Lat
+522,Overhead_Slam,Overhead Slam
+523,Overhead_Squat,Overhead Squat
+524,Overhead_Stretch,Overhead Stretch
+525,Overhead_Triceps,Overhead Triceps
+526,Pallof_Press,Pallof Press
+527,Pallof_Press_With_Rotation,Pallof Press With Rotation
+528,Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench,Palms-Down Dumbbell Wrist Curl Over A Bench
+529,Palms-Down_Wrist_Curl_Over_A_Bench,Palms-Down Wrist Curl Over A Bench
+530,Palms-Up_Barbell_Wrist_Curl_Over_A_Bench,Palms-Up Barbell Wrist Curl Over A Bench
+531,Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench,Palms-Up Dumbbell Wrist Curl Over A Bench
+532,Parallel_Bar_Dip,Parallel Bar Dip
+533,Pelvic_Tilt_Into_Bridge,Pelvic Tilt Into Bridge
+534,Peroneals_Stretch,Peroneals Stretch
+535,Peroneals-SMR,Peroneals-SMR
+536,Physioball_Hip_Bridge,Physioball Hip Bridge
+537,Pin_Presses,Pin Presses
+538,Piriformis-SMR,Piriformis-SMR
+539,Plank,Plank
+540,Plate_Pinch,Plate Pinch
+541,Plate_Twist,Plate Twist
+542,Platform_Hamstring_Slides,Platform Hamstring Slides
+543,Plie_Dumbbell_Squat,Plie Dumbbell Squat
+544,Plyo_Kettlebell_Pushups,Plyo Kettlebell Pushups
+545,Plyo_Push-up,Plyo Push-up
+546,Posterior_Tibialis_Stretch,Posterior Tibialis Stretch
+547,Power_Clean,Power Clean
+548,Power_Clean_from_Blocks,Power Clean from Blocks
+549,Power_Jerk,Power Jerk
+550,Power_Partials,Power Partials
+551,Power_Snatch,Power Snatch
+552,Power_Snatch_from_Blocks,Power Snatch from Blocks
+553,Power_Stairs,Power Stairs
+554,Preacher_Curl,Preacher Curl
+555,Preacher_Hammer_Dumbbell_Curl,Preacher Hammer Dumbbell Curl
+556,Press_Sit-Up,Press Sit-Up
+557,Prone_Manual_Hamstring,Prone Manual Hamstring
+558,Prowler_Sprint,Prowler Sprint
+559,Pull_Through,Pull Through
+560,Pullups,Pullups
+561,Push_Press,Push Press
+562,Push_Press_-_Behind_the_Neck,Push Press - Behind the Neck
+563,Push_Up_to_Side_Plank,Push Up to Side Plank
+564,Push-Up_Wide,Push-Up Wide
+565,Push-Ups_-_Close_Triceps_Position,Push-Ups - Close Triceps Position
+566,Push-Ups_With_Feet_Elevated,Push-Ups With Feet Elevated
+567,Push-Ups_With_Feet_On_An_Exercise_Ball,Push-Ups With Feet On An Exercise Ball
+568,Pushups,Pushups
+569,Pushups_Close_and_Wide_Hand_Positions,Pushups (Close and Wide Hand Positions)
+570,Pyramid,Pyramid
+571,Quad_Stretch,Quad Stretch
+572,Quadriceps-SMR,Quadriceps-SMR
+573,Quick_Leap,Quick Leap
+574,Rack_Delivery,Rack Delivery
+575,Rack_Pull_with_Bands,Rack Pull with Bands
+576,Rack_Pulls,Rack Pulls
+577,Rear_Leg_Raises,Rear Leg Raises
+578,Recumbent_Bike,Recumbent Bike
+579,Return_Push_from_Stance,Return Push from Stance
+580,Reverse_Band_Bench_Press,Reverse Band Bench Press
+581,Reverse_Band_Box_Squat,Reverse Band Box Squat
+582,Reverse_Band_Deadlift,Reverse Band Deadlift
+583,Reverse_Band_Power_Squat,Reverse Band Power Squat
+584,Reverse_Band_Sumo_Deadlift,Reverse Band Sumo Deadlift
+585,Reverse_Barbell_Curl,Reverse Barbell Curl
+586,Reverse_Barbell_Preacher_Curls,Reverse Barbell Preacher Curls
+587,Reverse_Cable_Curl,Reverse Cable Curl
+588,Reverse_Crunch,Reverse Crunch
+589,Reverse_Flyes,Reverse Flyes
+590,Reverse_Flyes_With_External_Rotation,Reverse Flyes With External Rotation
+591,Reverse_Grip_Bent-Over_Rows,Reverse Grip Bent-Over Rows
+592,Reverse_Grip_Triceps_Pushdown,Reverse Grip Triceps Pushdown
+593,Reverse_Hyperextension,Reverse Hyperextension
+594,Reverse_Machine_Flyes,Reverse Machine Flyes
+595,Reverse_Plate_Curls,Reverse Plate Curls
+596,Reverse_Triceps_Bench_Press,Reverse Triceps Bench Press
+597,Rhomboids-SMR,Rhomboids-SMR
+598,Rickshaw_Carry,Rickshaw Carry
+599,Rickshaw_Deadlift,Rickshaw Deadlift
+600,Ring_Dips,Ring Dips
+601,Rocket_Jump,Rocket Jump
+602,Rocking_Standing_Calf_Raise,Rocking Standing Calf Raise
+603,Rocky_Pull-Ups_Pulldowns,Rocky Pull-Ups/Pulldowns
+604,Romanian_Deadlift,Romanian Deadlift
+605,Romanian_Deadlift_from_Deficit,Romanian Deadlift from Deficit
+606,Rope_Climb,Rope Climb
+607,Rope_Crunch,Rope Crunch
+608,Rope_Jumping,Rope Jumping
+609,Rope_Straight-Arm_Pulldown,Rope Straight-Arm Pulldown
+610,Round_The_World_Shoulder_Stretch,Round The World Shoulder Stretch
+611,Rowing_Stationary,"Rowing, Stationary"
+612,Runners_Stretch,Runner's Stretch
+613,Running_Treadmill,"Running, Treadmill"
+614,Russian_Twist,Russian Twist
+615,Sandbag_Load,Sandbag Load
+616,Scapular_Pull-Up,Scapular Pull-Up
+617,Scissor_Kick,Scissor Kick
+618,Scissors_Jump,Scissors Jump
+619,Seated_Band_Hamstring_Curl,Seated Band Hamstring Curl
+620,Seated_Barbell_Military_Press,Seated Barbell Military Press
+621,Seated_Barbell_Twist,Seated Barbell Twist
+622,Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension,Seated Bent-Over One-Arm Dumbbell Triceps Extension
+623,Seated_Bent-Over_Rear_Delt_Raise,Seated Bent-Over Rear Delt Raise
+624,Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension,Seated Bent-Over Two-Arm Dumbbell Triceps Extension
+625,Seated_Biceps,Seated Biceps
+626,Seated_Cable_Rows,Seated Cable Rows
+627,Seated_Cable_Shoulder_Press,Seated Cable Shoulder Press
+628,Seated_Calf_Raise,Seated Calf Raise
+629,Seated_Calf_Stretch,Seated Calf Stretch
+630,Seated_Close-Grip_Concentration_Barbell_Curl,Seated Close-Grip Concentration Barbell Curl
+631,Seated_Dumbbell_Curl,Seated Dumbbell Curl
+632,Seated_Dumbbell_Inner_Biceps_Curl,Seated Dumbbell Inner Biceps Curl
+633,Seated_Dumbbell_Palms-Down_Wrist_Curl,Seated Dumbbell Palms-Down Wrist Curl
+634,Seated_Dumbbell_Palms-Up_Wrist_Curl,Seated Dumbbell Palms-Up Wrist Curl
+635,Seated_Dumbbell_Press,Seated Dumbbell Press
+636,Seated_Flat_Bench_Leg_Pull-In,Seated Flat Bench Leg Pull-In
+637,Seated_Floor_Hamstring_Stretch,Seated Floor Hamstring Stretch
+638,Seated_Front_Deltoid,Seated Front Deltoid
+639,Seated_Glute,Seated Glute
+640,Seated_Good_Mornings,Seated Good Mornings
+641,Seated_Hamstring,Seated Hamstring
+642,Seated_Hamstring_and_Calf_Stretch,Seated Hamstring and Calf Stretch
+643,Seated_Head_Harness_Neck_Resistance,Seated Head Harness Neck Resistance
+644,Seated_Leg_Curl,Seated Leg Curl
+645,Seated_Leg_Tucks,Seated Leg Tucks
+646,Seated_One-arm_Cable_Pulley_Rows,Seated One-arm Cable Pulley Rows
+647,Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl,Seated One-Arm Dumbbell Palms-Down Wrist Curl
+648,Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl,Seated One-Arm Dumbbell Palms-Up Wrist Curl
+649,Seated_Overhead_Stretch,Seated Overhead Stretch
+650,Seated_Palm-Up_Barbell_Wrist_Curl,Seated Palm-Up Barbell Wrist Curl
+651,Seated_Palms-Down_Barbell_Wrist_Curl,Seated Palms-Down Barbell Wrist Curl
+652,Seated_Side_Lateral_Raise,Seated Side Lateral Raise
+653,Seated_Triceps_Press,Seated Triceps Press
+654,Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl,Seated Two-Arm Palms-Up Low-Pulley Wrist Curl
+655,See-Saw_Press_Alternating_Side_Press,See-Saw Press (Alternating Side Press)
+656,Shotgun_Row,Shotgun Row
+657,Shoulder_Circles,Shoulder Circles
+658,Shoulder_Press_-_With_Bands,Shoulder Press - With Bands
+659,Shoulder_Raise,Shoulder Raise
+660,Shoulder_Stretch,Shoulder Stretch
+661,Side_Bridge,Side Bridge
+662,Side_Hop-Sprint,Side Hop-Sprint
+663,Side_Jackknife,Side Jackknife
+664,Side_Lateral_Raise,Side Lateral Raise
+665,Side_Laterals_to_Front_Raise,Side Laterals to Front Raise
+666,Side_Leg_Raises,Side Leg Raises
+667,Side_Lying_Groin_Stretch,Side Lying Groin Stretch
+668,Side_Neck_Stretch,Side Neck Stretch
+669,Side_Standing_Long_Jump,Side Standing Long Jump
+670,Side_to_Side_Box_Shuffle,Side to Side Box Shuffle
+671,Side_To_Side_Chins,Side To Side Chins
+672,Side_Wrist_Pull,Side Wrist Pull
+673,Side-Lying_Floor_Stretch,Side-Lying Floor Stretch
+674,Single_Dumbbell_Raise,Single Dumbbell Raise
+675,Single_Leg_Butt_Kick,Single Leg Butt Kick
+676,Single_Leg_Glute_Bridge,Single Leg Glute Bridge
+677,Single_Leg_Push-off,Single Leg Push-off
+678,Single-Arm_Cable_Crossover,Single-Arm Cable Crossover
+679,Single-Arm_Linear_Jammer,Single-Arm Linear Jammer
+680,Single-Arm_Push-Up,Single-Arm Push-Up
+681,Single-Cone_Sprint_Drill,Single-Cone Sprint Drill
+682,Single-Leg_High_Box_Squat,Single-Leg High Box Squat
+683,Single-Leg_Hop_Progression,Single-Leg Hop Progression
+684,Single-Leg_Lateral_Hop,Single-Leg Lateral Hop
+685,Single-Leg_Leg_Extension,Single-Leg Leg Extension
+686,Single-Leg_Stride_Jump,Single-Leg Stride Jump
+687,Sit_Squats,Sit Squats
+688,Sit-Up,Sit-Up
+689,Skating,Skating
+690,Sled_Drag_-_Harness,Sled Drag - Harness
+691,Sled_Overhead_Backward_Walk,Sled Overhead Backward Walk
+692,Sled_Overhead_Triceps_Extension,Sled Overhead Triceps Extension
+693,Sled_Push,Sled Push
+694,Sled_Reverse_Flye,Sled Reverse Flye
+695,Sled_Row,Sled Row
+696,Sledgehammer_Swings,Sledgehammer Swings
+697,Smith_Incline_Shoulder_Raise,Smith Incline Shoulder Raise
+698,Smith_Machine_Behind_the_Back_Shrug,Smith Machine Behind the Back Shrug
+699,Smith_Machine_Bench_Press,Smith Machine Bench Press
+700,Smith_Machine_Bent_Over_Row,Smith Machine Bent Over Row
+701,Smith_Machine_Calf_Raise,Smith Machine Calf Raise
+702,Smith_Machine_Close-Grip_Bench_Press,Smith Machine Close-Grip Bench Press
+703,Smith_Machine_Decline_Press,Smith Machine Decline Press
+704,Smith_Machine_Hang_Power_Clean,Smith Machine Hang Power Clean
+705,Smith_Machine_Hip_Raise,Smith Machine Hip Raise
+706,Smith_Machine_Incline_Bench_Press,Smith Machine Incline Bench Press
+707,Smith_Machine_Leg_Press,Smith Machine Leg Press
+708,Smith_Machine_One-Arm_Upright_Row,Smith Machine One-Arm Upright Row
+709,Smith_Machine_Overhead_Shoulder_Press,Smith Machine Overhead Shoulder Press
+710,Smith_Machine_Pistol_Squat,Smith Machine Pistol Squat
+711,Smith_Machine_Reverse_Calf_Raises,Smith Machine Reverse Calf Raises
+712,Smith_Machine_Squat,Smith Machine Squat
+713,Smith_Machine_Stiff-Legged_Deadlift,Smith Machine Stiff-Legged Deadlift
+714,Smith_Machine_Upright_Row,Smith Machine Upright Row
+715,Smith_Single-Leg_Split_Squat,Smith Single-Leg Split Squat
+716,Snatch,Snatch
+717,Snatch_Balance,Snatch Balance
+718,Snatch_Deadlift,Snatch Deadlift
+719,Snatch_from_Blocks,Snatch from Blocks
+720,Snatch_Pull,Snatch Pull
+721,Snatch_Shrug,Snatch Shrug
+722,Speed_Band_Overhead_Triceps,Speed Band Overhead Triceps
+723,Speed_Box_Squat,Speed Box Squat
+724,Speed_Squats,Speed Squats
+725,Spell_Caster,Spell Caster
+726,Spider_Crawl,Spider Crawl
+727,Spider_Curl,Spider Curl
+728,Spinal_Stretch,Spinal Stretch
+729,Split_Clean,Split Clean
+730,Split_Jerk,Split Jerk
+731,Split_Jump,Split Jump
+732,Split_Snatch,Split Snatch
+733,Split_Squat_with_Dumbbells,Split Squat with Dumbbells
+734,Split_Squats,Split Squats
+735,Squat_Jerk,Squat Jerk
+736,Squat_with_Bands,Squat with Bands
+737,Squat_with_Chains,Squat with Chains
+738,Squat_with_Plate_Movers,Squat with Plate Movers
+739,Squats_-_With_Bands,Squats - With Bands
+740,Stairmaster,Stairmaster
+741,Standing_Alternating_Dumbbell_Press,Standing Alternating Dumbbell Press
+742,Standing_Barbell_Calf_Raise,Standing Barbell Calf Raise
+743,Standing_Barbell_Press_Behind_Neck,Standing Barbell Press Behind Neck
+744,Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension,Standing Bent-Over One-Arm Dumbbell Triceps Extension
+745,Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension,Standing Bent-Over Two-Arm Dumbbell Triceps Extension
+746,Standing_Biceps_Cable_Curl,Standing Biceps Cable Curl
+747,Standing_Biceps_Stretch,Standing Biceps Stretch
+748,Standing_Bradford_Press,Standing Bradford Press
+749,Standing_Cable_Chest_Press,Standing Cable Chest Press
+750,Standing_Cable_Lift,Standing Cable Lift
+751,Standing_Cable_Wood_Chop,Standing Cable Wood Chop
+752,Standing_Calf_Raises,Standing Calf Raises
+753,Standing_Concentration_Curl,Standing Concentration Curl
+754,Standing_Dumbbell_Calf_Raise,Standing Dumbbell Calf Raise
+755,Standing_Dumbbell_Press,Standing Dumbbell Press
+756,Standing_Dumbbell_Reverse_Curl,Standing Dumbbell Reverse Curl
+757,Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head,Standing Dumbbell Straight-Arm Front Delt Raise Above Head
+758,Standing_Dumbbell_Triceps_Extension,Standing Dumbbell Triceps Extension
+759,Standing_Dumbbell_Upright_Row,Standing Dumbbell Upright Row
+760,Standing_Elevated_Quad_Stretch,Standing Elevated Quad Stretch
+761,Standing_Front_Barbell_Raise_Over_Head,Standing Front Barbell Raise Over Head
+762,Standing_Gastrocnemius_Calf_Stretch,Standing Gastrocnemius Calf Stretch
+763,Standing_Hamstring_and_Calf_Stretch,Standing Hamstring and Calf Stretch
+764,Standing_Hip_Circles,Standing Hip Circles
+765,Standing_Hip_Flexors,Standing Hip Flexors
+766,Standing_Inner-Biceps_Curl,Standing Inner-Biceps Curl
+767,Standing_Lateral_Stretch,Standing Lateral Stretch
+768,Standing_Leg_Curl,Standing Leg Curl
+769,Standing_Long_Jump,Standing Long Jump
+770,Standing_Low-Pulley_Deltoid_Raise,Standing Low-Pulley Deltoid Raise
+771,Standing_Low-Pulley_One-Arm_Triceps_Extension,Standing Low-Pulley One-Arm Triceps Extension
+772,Standing_Military_Press,Standing Military Press
+773,Standing_Olympic_Plate_Hand_Squeeze,Standing Olympic Plate Hand Squeeze
+774,Standing_One-Arm_Cable_Curl,Standing One-Arm Cable Curl
+775,Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench,Standing One-Arm Dumbbell Curl Over Incline Bench
+776,Standing_One-Arm_Dumbbell_Triceps_Extension,Standing One-Arm Dumbbell Triceps Extension
+777,Standing_Overhead_Barbell_Triceps_Extension,Standing Overhead Barbell Triceps Extension
+778,Standing_Palm-In_One-Arm_Dumbbell_Press,Standing Palm-In One-Arm Dumbbell Press
+779,Standing_Palms-In_Dumbbell_Press,Standing Palms-In Dumbbell Press
+780,Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl,Standing Palms-Up Barbell Behind The Back Wrist Curl
+781,Standing_Pelvic_Tilt,Standing Pelvic Tilt
+782,Standing_Rope_Crunch,Standing Rope Crunch
+783,Standing_Soleus_And_Achilles_Stretch,Standing Soleus And Achilles Stretch
+784,Standing_Toe_Touches,Standing Toe Touches
+785,Standing_Towel_Triceps_Extension,Standing Towel Triceps Extension
+786,Standing_Two-Arm_Overhead_Throw,Standing Two-Arm Overhead Throw
+787,Star_Jump,Star Jump
+788,Step_Mill,Step Mill
+789,Step-up_with_Knee_Raise,Step-up with Knee Raise
+790,Stiff_Leg_Barbell_Good_Morning,Stiff Leg Barbell Good Morning
+791,Stiff-Legged_Barbell_Deadlift,Stiff-Legged Barbell Deadlift
+792,Stiff-Legged_Dumbbell_Deadlift,Stiff-Legged Dumbbell Deadlift
+793,Stomach_Vacuum,Stomach Vacuum
+794,Straight_Bar_Bench_Mid_Rows,Straight Bar Bench Mid Rows
+795,Straight_Raises_on_Incline_Bench,Straight Raises on Incline Bench
+796,Straight-Arm_Dumbbell_Pullover,Straight-Arm Dumbbell Pullover
+797,Straight-Arm_Pulldown,Straight-Arm Pulldown
+798,Stride_Jump_Crossover,Stride Jump Crossover
+799,Sumo_Deadlift,Sumo Deadlift
+800,Sumo_Deadlift_with_Bands,Sumo Deadlift with Bands
+801,Sumo_Deadlift_with_Chains,Sumo Deadlift with Chains
+802,Superman,Superman
+803,Supine_Chest_Throw,Supine Chest Throw
+804,Supine_One-Arm_Overhead_Throw,Supine One-Arm Overhead Throw
+805,Supine_Two-Arm_Overhead_Throw,Supine Two-Arm Overhead Throw
+806,Suspended_Fallout,Suspended Fallout
+807,Suspended_Push-Up,Suspended Push-Up
+808,Suspended_Reverse_Crunch,Suspended Reverse Crunch
+809,Suspended_Row,Suspended Row
+810,Suspended_Split_Squat,Suspended Split Squat
+811,Svend_Press,Svend Press
+812,T-Bar_Row_with_Handle,T-Bar Row with Handle
+813,Tate_Press,Tate Press
+814,The_Straddle,The Straddle
+815,Thigh_Abductor,Thigh Abductor
+816,Thigh_Adductor,Thigh Adductor
+817,Tire_Flip,Tire Flip
+818,Toe_Touchers,Toe Touchers
+819,Torso_Rotation,Torso Rotation
+820,Trail_Running_Walking,Trail Running/Walking
+821,Trap_Bar_Deadlift,Trap Bar Deadlift
+822,Tricep_Dumbbell_Kickback,Tricep Dumbbell Kickback
+823,Tricep_Side_Stretch,Tricep Side Stretch
+824,Triceps_Overhead_Extension_with_Rope,Triceps Overhead Extension with Rope
+825,Triceps_Pushdown,Triceps Pushdown
+826,Triceps_Pushdown_-_Rope_Attachment,Triceps Pushdown - Rope Attachment
+827,Triceps_Pushdown_-_V-Bar_Attachment,Triceps Pushdown - V-Bar Attachment
+828,Triceps_Stretch,Triceps Stretch
+829,Tuck_Crunch,Tuck Crunch
+830,Two-Arm_Dumbbell_Preacher_Curl,Two-Arm Dumbbell Preacher Curl
+831,Two-Arm_Kettlebell_Clean,Two-Arm Kettlebell Clean
+832,Two-Arm_Kettlebell_Jerk,Two-Arm Kettlebell Jerk
+833,Two-Arm_Kettlebell_Military_Press,Two-Arm Kettlebell Military Press
+834,Two-Arm_Kettlebell_Row,Two-Arm Kettlebell Row
+835,Underhand_Cable_Pulldowns,Underhand Cable Pulldowns
+836,Upper_Back_Stretch,Upper Back Stretch
+837,Upper_Back-Leg_Grab,Upper Back-Leg Grab
+838,Upright_Barbell_Row,Upright Barbell Row
+839,Upright_Cable_Row,Upright Cable Row
+840,Upright_Row_-_With_Bands,Upright Row - With Bands
+841,Upward_Stretch,Upward Stretch
+842,V-Bar_Pulldown,V-Bar Pulldown
+843,V-Bar_Pullup,V-Bar Pullup
+844,Vertical_Swing,Vertical Swing
+845,Walking_Treadmill,"Walking, Treadmill"
+846,Weighted_Ball_Hyperextension,Weighted Ball Hyperextension
+847,Weighted_Ball_Side_Bend,Weighted Ball Side Bend
+848,Weighted_Bench_Dip,Weighted Bench Dip
+849,Weighted_Crunches,Weighted Crunches
+850,Weighted_Jump_Squat,Weighted Jump Squat
+851,Weighted_Pull_Ups,Weighted Pull Ups
+852,Weighted_Sissy_Squat,Weighted Sissy Squat
+853,Weighted_Sit-Ups_-_With_Bands,Weighted Sit-Ups - With Bands
+854,Weighted_Squat,Weighted Squat
+855,Wide_Stance_Barbell_Squat,Wide Stance Barbell Squat
+856,Wide_Stance_Stiff_Legs,Wide Stance Stiff Legs
+857,Wide-Grip_Barbell_Bench_Press,Wide-Grip Barbell Bench Press
+858,Wide-Grip_Decline_Barbell_Bench_Press,Wide-Grip Decline Barbell Bench Press
+859,Wide-Grip_Decline_Barbell_Pullover,Wide-Grip Decline Barbell Pullover
+860,Wide-Grip_Lat_Pulldown,Wide-Grip Lat Pulldown
+861,Wide-Grip_Pulldown_Behind_The_Neck,Wide-Grip Pulldown Behind The Neck
+862,Wide-Grip_Rear_Pull-Up,Wide-Grip Rear Pull-Up
+863,Wide-Grip_Standing_Barbell_Curl,Wide-Grip Standing Barbell Curl
+864,Wind_Sprints,Wind Sprints
+865,Windmills,Windmills
+866,Worlds_Greatest_Stretch,World's Greatest Stretch
+867,Wrist_Circles,Wrist Circles
+868,Wrist_Roller,Wrist Roller
+869,Wrist_Rotations_with_Straight_Bar,Wrist Rotations with Straight Bar
+870,Yoke_Walk,Yoke Walk
+871,Zercher_Squats,Zercher Squats
+872,Zottman_Curl,Zottman Curl
+873,Zottman_Preacher_Curl,Zottman Preacher Curl
